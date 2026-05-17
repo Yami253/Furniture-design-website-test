@@ -1,0 +1,8 @@
+ui:
+  test_url: "https://test-ai-furniture.com"
+  pre_url: "https://pre-ai-furniture.com"
+user:
+  username: "test_user_001"
+  password: "Test@123456"
+api:
+  env: "test"
